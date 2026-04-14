@@ -1,0 +1,30 @@
+# Xcode
+## User settings
+**/.xcuserstate
+**/.xcuserdatad/
+**/.xcbkptlist
+
+## Build results
+**/DerivedData/
+**/*.ipa
+**/*.dSYM.zip
+**/*.dSYM
+
+## CocoaPods
+**/Pods/
+**/*.xcworkspace
+
+## Carthage
+**/Carthage/Build/
+
+## SPM
+**/.swiftpm/configuration/registries.json
+**/.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata
+
+## Environment
+**/*.env
+**/.env.local
+
+## Misc
+**/*.log
+**/.DS_Store
